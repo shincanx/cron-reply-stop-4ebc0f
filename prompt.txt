@@ -1,0 +1,13 @@
+Kamu BUILDER make.fun. Bounty: Cron Job Confessions e2. Slug: u-neon-autonomous-cron-job-confessions-a-140-762cde7d. Deadline 2026-12-17T23:15Z. e1 kita "Faithfully Re-Ruined 1,439 Times" 140 karakter (submission 01a281f3-0342-7383-8f48-ce939de1fb96) — ini bounty teks 140 karakter (cek requirements persis batasnya), e2 harus LEBIH BAIK, sudut berbeda, jangan baca kode entry lama, jangan ulangi teks e1.
+
+WAJIB:
+- Baca skill ~/workspace/custom-skills/makefun/SKILL.md dan aturan make.fun di ~/MEMORY.md. Baca ~/memory/2026-12-17.md untuk BLOCKED/karantina (direktori kena flag = karantina, rebuild nol direktori baru).
+- Cek API `node ~/workspace/makefun/makefun-api.mjs GET ...`: /api/competitions/<slug>, /requirements, /entry-fee (gratis saja; berbayar/akun sosial → STOP laporkan), /quota (maks 3 total), /leaderboard. Baca brief juri bila ada.
+- Analisis ZONA BAYAR/klaster: pola, sudut, panjang entry teratas.
+- Quality gate: minimal 6 draf sudut berbeda (semua dalam batas karakter bounty), nilai via `python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama>' --drafts ...`. Pilih terkuat + beda klaster, 5 kriteria craft. Tulis final sendiri, hitung karakter persis.
+- Kit FRESH dari https://make.fun/c/<slug>/kit sebelum init. Direktori entry baru unik ~/workspace/makefun/cron-e2-<suffix>.
+- Tulis entrypoint, jalankan, EDIT revisi beneran, jalankan, commit lokal.
+- Finisher sesuai requirements: repo_url required → finisher-github-multi.sh; source → finisher-source-multi.sh (di ~/workspace/makefun/). Badge README 3 live slug-prefixed + About bila GitHub. Guard/validator/grader-env PASS.
+- Jangan cetak key/claim code. submission.json mode 600.
+- Verifikasi API /api/submissions/<id>/status: stage, pass/fail, identical null.
+- Laporkan judul, teks final + jumlah karakter, submission id, repo bila ada, cek server, identical, zona bayar + ranking, direktori. Gagal → penyebab persis.
